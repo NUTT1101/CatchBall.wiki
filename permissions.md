@@ -1,0 +1,2 @@
+- `catchball.op`: allow the player to use plugin commands.
+- `catchball.use`: allow the player to use catchball.
