@@ -1,5 +1,5 @@
-- /ctb reload Reload plugin. 
-- /ctb list Lists all catchable entities and states. 
-- /ctb add [ALL | (entity_name)] Add the entity to the catch list. 
-- /ctb remove [ALL | (entity_name)] Remove the entity from the catchable list. 
-- /ctb give [player] [GoldEgg | CatchBall] [Amount] Give special items of plugins to player
+- `/ctb reload` Reload plugin. 
+- `/ctb list` Lists all catchable entities and states. 
+- `/ctb add [ALL | (entity_name)]` Add the entity to the catch list. 
+- `/ctb remove [ALL | (entity_name)]` Remove the entity from the catchable list. 
+- `/ctb give [player] [GoldEgg | CatchBall] [Amount]` Give special items of plugins to player
